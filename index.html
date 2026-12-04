@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+  <title>Lumber Harvest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <header id="hud">
+    <div class="brand"><div class="brandMark">LH</div><div><small>LUMBER</small><strong>HARVEST</strong></div></div>
+    <div class="topStats">
+      <div class="stat"><span class="statIcon woodIcon">▰</span><div><small>LOGS</small><strong id="logs">0</strong></div></div>
+      <div class="stat"><span class="coinIcon">$</span><div><small>COINS</small><strong id="coins">320</strong></div></div>
+      <div class="levelStat"><small>FORESTER LV.</small><strong id="level">1</strong><div class="xp"><i id="xpBar"></i></div></div>
+    </div>
+  </header>
+
+  <aside id="mission">
+    <small>CURRENT JOB</small>
+    <strong id="missionText">Deliver 8 logs</strong>
+    <div class="missionTrack"><i id="missionBar"></i></div>
+  </aside>
+
+  <div id="interact" class="hidden"><kbd>E</kbd><span id="interactText">CHOP</span></div>
+
+  <div id="shop" class="panel hidden">
+    <button class="close" id="closeShop">×</button>
+    <small>THE SAWMILL</small>
+    <h1>Upgrade Shed</h1>
+    <div class="shopGrid">
+      <button class="upgrade" data-upgrade="axe"><div class="upgradeIcon">🪓</div><div><strong>Steel Axe</strong><span>More damage</span></div><b id="axePrice">180 $</b></button>
+      <button class="upgrade" data-upgrade="speed"><div class="upgradeIcon">⚡</div><div><strong>Trail Boots</strong><span>Move faster</span></div><b id="speedPrice">150 $</b></button>
+      <button class="upgrade" data-upgrade="bag"><div class="upgradeIcon">▰</div><div><strong>Log Cart</strong><span>Carry more logs</span></div><b id="bagPrice">220 $</b></button>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <div id="mobileControls">
+    <div id="joystick"><i></i></div>
+    <button id="chopBtn">CHOP</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
